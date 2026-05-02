@@ -1,0 +1,40 @@
+{
+  "expo": {
+    "name": "Spark Miles",
+    "slug": "sparkmilage",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon-store.png",
+    "userInterfaceStyle": "light",
+    "scheme": "sparkmiles",
+    "splash": {
+      "backgroundColor": "#f7fbf9"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.muellertek.sparkmiles"
+    },
+    "android": {
+      "package": "com.muellertek.sparkmiles",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/icon-store.png",
+        "backgroundColor": "#ffffff"
+      }
+    },
+    "web": {
+      "bundler": "metro"
+    },
+    "plugins": [
+      "expo-asset"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "f1300895-ac86-48ca-859e-11e174b68405"
+      }
+    },
+    "owner": "mmueller8690"
+  }
+}
