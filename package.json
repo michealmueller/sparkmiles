@@ -16,7 +16,7 @@
   "dependencies": {
     "@expo/metro-runtime": "~6.1.2",
     "@react-native-async-storage/async-storage": "1.23.1",
-    "expo": "54",
+    "expo": "57",
     "expo-asset": "~12.0.13",
     "expo-file-system": "~19.0.22",
     "expo-location": "~19.0.8",
